@@ -1,3 +1,3 @@
 # firstrepo
 This is my first Git Repository.
-Author - Manpreet Kaur
+Author - Manpreet Kaur Chawla
